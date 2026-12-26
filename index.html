@@ -1,0 +1,85 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>M Studio · Salão de beleza em Guaratinguetá</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--pre:#101012;--ro:#e9a3b8;--rf:#b83a68;--co:#c58a5b;--ce:#7a4a22;--ar:#f4ece6;--m:22px}
+*{box-sizing:border-box;margin:0}img{display:block;max-width:100%;height:auto}html,body{overflow-x:clip}
+body{font:400 17px/1.55 "Public Sans",sans-serif;background:var(--ar);color:var(--pre)}
+h1,h2,h3{overflow-wrap:break-word;font-weight:700;font-family:Syne,sans-serif;line-height:1.02;letter-spacing:-.01em}
+.w{max-width:1180px;margin:0 auto;padding:0 var(--m)}section{padding:84px 0}
+.lab{font:700 13px/1 "Public Sans";letter-spacing:.16em;text-transform:uppercase;color:var(--rf);margin-bottom:16px;display:block}
+.dark .lab{color:var(--ro)}
+.btn{display:inline-block;padding:16px 26px;background:var(--rf);color:#fff;font-weight:700;text-decoration:none;border-radius:4px;border:0;font-size:17px}
+.btn.alt{background:transparent;border:2px solid var(--ro);color:var(--ro)}.btn.mini{padding:12px 18px;font-size:15px}
+.dark{background:var(--pre);color:#f4ece6}
+.top{padding:0;overflow:hidden}.top .g{display:grid;grid-template-columns:minmax(0,1fr);}
+.top .ph{order:-1;position:relative}.top .ph img{width:100%;aspect-ratio:4/4.3;object-fit:cover}
+.top .tx{padding:36px var(--m) 56px}.top h1{font-size:clamp(36px,10vw,72px);font-weight:700;margin-bottom:20px}
+.top h1 em{font-style:normal;color:var(--ro)}.top p{max-width:30em;color:#e9dfd8;margin-bottom:28px}
+.top .bt{display:flex;gap:12px;flex-wrap:wrap}
+.mono{font:800 15px Syne;letter-spacing:.3em;color:var(--co);margin-bottom:26px}
+.faixa{background:var(--ro);padding:34px 0;color:var(--pre)}.faixa .w{display:flex;gap:18px 40px;align-items:center;flex-wrap:wrap}
+.faixa b{font:700 56px/1 Syne}.faixa p{font-weight:500;max-width:26em}
+.vit h2,.sal h2,.gal h2,.dd h2,.mp h2,.du h2,.ho h2{font-size:clamp(28px,6.6vw,54px);margin-bottom:14px}
+.sub{max-width:34em;margin-bottom:36px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:#fff;border-radius:4px;overflow:hidden;display:flex;flex-direction:column;min-width:0;box-shadow:6px 6px 0 var(--pre)}
+.card .pic{aspect-ratio:3/4;overflow:hidden}.card .pic img{width:100%;height:100%;object-fit:cover}
+.card.wide{grid-column:1/-1}.card.wide .pic{aspect-ratio:16/10}
+.cb{padding:18px 16px 20px;display:flex;flex-direction:column;gap:8px;flex:1}.cb h3{font-size:clamp(17px,4.6vw,23px);overflow-wrap:anywhere}.cb p{font-size:15px;flex:1}
+.num{font:800 14px Syne;color:var(--rf)}.cb .btn{align-self:flex-start}
+.sal .g2{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}.sal .pic img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.sal p{max-width:34em;margin-bottom:14px}.sal li{margin:6px 0 6px 20px;color:#e9dfd8}
+.frase{background:var(--rf);color:#fff;padding:90px 0}.frase p{font:700 clamp(26px,6vw,48px)/1.12 Syne;max-width:18em}
+.gal .gg{display:grid;grid-template-columns:1fr 1fr;gap:14px}.gal .gg div{overflow:hidden;border-radius:4px}
+.gal img{width:100%;height:100%;object-fit:cover}.gal .a{aspect-ratio:4/5}.gal .b{aspect-ratio:1}.gal .l{grid-column:1/-1;aspect-ratio:16/10}
+.dd .dg{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+.dep{background:var(--pre);color:#f4ece6;padding:28px 24px;border-radius:4px;border-top:6px solid var(--ro)}.dep .st{color:var(--ro);letter-spacing:.2em;margin-bottom:12px}
+.dep blockquote{font-size:18px;margin-bottom:16px}.dep figcaption{font-weight:700;color:#e9dfd8;font-size:15px}
+.mp{background:#ebdcd2}form{background:#fff;padding:28px 22px;border-radius:4px;box-shadow:6px 6px 0 var(--pre);max-width:640px}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}legend{font:800 22px Syne;margin-bottom:12px}
+fieldset label{display:block;padding:14px 16px;border:2px solid var(--pre);border-radius:4px;font-weight:500;cursor:pointer}
+fieldset label:has(input[type=checkbox]:checked){background:var(--pre);color:#fff}fieldset label:has(:focus-visible){outline:3px solid var(--rf);outline-offset:2px}
+fieldset input{margin-right:10px;accent-color:var(--rf)}
+form>label{display:block;font-weight:700;margin-bottom:6px}form input[type=text]{width:100%;padding:14px;border:2px solid var(--pre);border-radius:4px;font:inherit;margin-bottom:18px}
+[data-msg]{background:var(--ar);padding:14px;border-left:5px solid var(--rf);margin-bottom:18px;font-size:15px}
+details{border-bottom:2px solid var(--pre);padding:20px 0}summary{font:800 21px Syne;cursor:pointer}details p{margin-top:10px;max-width:38em}
+.ho .hg{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}.ho table{border-collapse:collapse;width:100%;max-width:480px}
+.ho td{padding:12px 0;border-bottom:1px solid #4a4a50}.ho td:last-child{text-align:right;font-weight:700}.ho .fe td:last-child{color:var(--ro)}
+.ho address{font-style:normal;margin-bottom:24px;font-size:19px}
+footer{background:var(--pre);color:#cfc6bf;padding:36px 0 120px;font-size:14px}
+.fx{position:fixed;left:16px;right:16px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .35s;text-align:center}.fx.on{transform:none}.fx a{display:block;box-shadow:0 6px 20px #0006}
+@media(min-width:860px){.top .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:900px;align-items:stretch}.top .ph{order:2}.top .ph img{height:100%;aspect-ratio:auto}.top .tx{padding:90px 56px 90px max(var(--m),calc((100vw - 1180px)/2));align-self:center}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.card.wide{grid-column:span 3;flex-direction:row}.card.wide .pic{flex:1.3;aspect-ratio:auto;min-height:340px}.card.wide .cb{flex:1;justify-content:center}
+.sal .g2{grid-template-columns:1fr 1fr;align-items:center;gap:60px}.dd .dg{grid-template-columns:1fr 1fr}.ho .hg{grid-template-columns:1fr 1fr}.gal .gg{grid-template-columns:repeat(4,1fr)}.gal .l{grid-column:span 2}.fx{display:none}}
+</style></head><body>
+<header class="top dark"><div class="g"><div class="ph" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada do M Studio em Guaratinguetá"></div></div>
+<div class="tx"><div class="mono" data-abre="0">M STUDIO · GUARATINGUETÁ</div><h1 data-abre="1">Cabelo com <em>cuidado</em> em cada detalhe.</h1><p data-abre="2">Salão de beleza no Pedregulho. Veja o trabalho, escolha o que quer e já chame no WhatsApp para marcar o seu horário.</p>
+<div class="bt" data-cta-topo data-abre="3"><a data-btn class="btn" href="https://wa.me/5512996185612?text=Oi%2C%20M%20Studio%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar no WhatsApp</a><a data-btn class="btn alt" href="#vitrine">Ver o trabalho</a></div></div></div></header>
+<div class="faixa"><div class="w"><b>4,9</b><p>Nota no Google, com 80 avaliações de clientes do salão.</p></div></div>
+<section class="vit" id="vitrine"><div class="w"><span class="lab">O trabalho</span><h2>Escolha o seu cabelo</h2><p class="sub">Resultados feitos no salão. Toque em um para chamar no WhatsApp já com a mensagem pronta.</p><div class="grid"><article class="card" data-entra="foto"><div class="pic"><img src="img/loiro.jpg" alt="Loiro no M Studio" loading="lazy"></div><div class="cb"><span class="num">01</span><h3>Loiro</h3><p>Loiro longo com ondas soltas, do tom claro às pontas.</p><a data-btn class="btn mini" href="https://wa.me/5512996185612?text=Oi%2C%20M%20Studio%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20loiro.%20Quais%20hor%C3%A1rios%20t%C3%AAm%3F" target="_blank" rel="noopener">Quero este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/raiz.jpg" alt="Raiz esfumada no M Studio" loading="lazy"></div><div class="cb"><span class="num">02</span><h3>Raiz esfumada</h3><p>Raiz mais escura que se abre em luz até o comprimento.</p><a data-btn class="btn mini" href="https://wa.me/5512996185612?text=Oi%2C%20M%20Studio%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20raiz%20esfumada.%20Quais%20hor%C3%A1rios%20t%C3%AAm%3F" target="_blank" rel="noopener">Quero este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/cachos.jpg" alt="Cachos longos no M Studio" loading="lazy"></div><div class="cb"><span class="num">03</span><h3>Cachos longos</h3><p>Ondas largas e cabelo comprido, em tom castanho com reflexos.</p><a data-btn class="btn mini" href="https://wa.me/5512996185612?text=Oi%2C%20M%20Studio%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20cachos%20e%20ondas.%20Quais%20hor%C3%A1rios%20t%C3%AAm%3F" target="_blank" rel="noopener">Quero este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/mechas.jpg" alt="Mechas no M Studio" loading="lazy"></div><div class="cb"><span class="num">04</span><h3>Mechas</h3><p>Mechas douradas sobre a base castanha, com brilho de ponta a ponta.</p><a data-btn class="btn mini" href="https://wa.me/5512996185612?text=Oi%2C%20M%20Studio%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20mechas.%20Quais%20hor%C3%A1rios%20t%C3%AAm%3F" target="_blank" rel="noopener">Quero este</a></div></article><article class="card wide" data-entra="foto"><div class="pic"><img src="img/luzes.jpg" alt="Luzes no castanho no M Studio" loading="lazy"></div><div class="cb"><span class="num">05</span><h3>Luzes no castanho</h3><p>Luzes suaves no cabelo castanho, em ondas até o meio das costas.</p><a data-btn class="btn mini" href="https://wa.me/5512996185612?text=Oi%2C%20M%20Studio%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20luzes.%20Quais%20hor%C3%A1rios%20t%C3%AAm%3F" target="_blank" rel="noopener">Quero este</a></div></article></div></div></section>
+<section class="sal dark"><div class="w g2"><div data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Por dentro do M Studio" loading="lazy"></div></div><div><span class="lab">O salão</span><h2>Um espaço claro, feito para você ficar à vontade</h2><p>Pé-direito alto, luminárias em trilho, espelhos redondos nas bancadas e lavatórios com cadeira reclinável. Poltronas vermelhas para esperar com conforto.</p><ul><li>Bancadas com espelhos redondos</li><li>Lavatórios com cadeira reclinável</li><li>Cantinho com poltronas vermelhas</li></ul></div></div></section>
+<div class="frase"><div class="w"><p data-palavras>Cabelo bonito começa com quem escuta o que você quer.</p></div></div>
+<section class="gal"><div class="w"><span class="lab">Por dentro e por fora</span><h2>Conheça o espaço</h2><p class="sub">Da porta com o monograma MM às bancadas, tudo no Pedregulho, em Guaratinguetá.</p><div class="gg"><div class="l" data-entra="foto"><div class="pic" style="height:100%"><img src="img/porta.jpg" alt="Entrada com o monograma MM" loading="lazy"></div></div><div class="a"><img src="img/lavatorio.jpg" alt="Lavatórios" loading="lazy"></div><div class="a"><img src="img/espelhos.jpg" alt="Espelhos e poltronas" loading="lazy"></div><div class="l"><img src="img/luzes-teto.jpg" alt="Iluminação do salão" loading="lazy"></div></div></div></section>
+<section class="dd dark"><div class="w"><span class="lab">Quem deu 5 estrelas</span><h2>Clientes falam do atendimento</h2><p class="sub">Avaliações reais, publicadas no Google.</p><div class="dg"><figure class="dep"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Ótimos profissionais, seres humanos incríveis, simplesmente amei o resultado e conhecê-los.</blockquote><figcaption>Talita A. · no Google</figcaption></figure><figure class="dep"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Excelente atendimento e pessoas fantásticas, além claro do trabalho impecável.</blockquote><figcaption>Elaine F. · no Google</figcaption></figure><figure class="dep"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Tive uma experiência maravilhosa nesse salão! Desde o atendimento até o resultado final, tudo foi impecável. Os profissionais são extremamente atenciosos, cuidadosos e muito competentes.</blockquote><figcaption>Yasmin S. · no Google</figcaption></figure><figure class="dep"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>eles arrasam! sem contar o atendimento e a atenção que eles têm com as clientes</blockquote><figcaption>Ana L. · no Google</figcaption></figure></div></div></section>
+<section class="mp"><div class="w"><span class="lab">Passo a passo</span><h2>Monte o seu horário</h2><p class="sub">Marque o que você quer e a mensagem se escreve sozinha.</p>
+<form data-pedido="5512996185612" data-oi="Oi, M Studio! Vim pelo site e quero" data-verbo="marcar" data-vazio="marcar um horário" data-fim="Quais dias e horários têm?"><fieldset><legend>O que você quer fazer?</legend><label><input type="checkbox" value="loiro" checked>Loiro</label><label><input type="checkbox" value="raiz esfumada">Raiz esfumada</label><label><input type="checkbox" value="cachos e ondas">Cachos e ondas</label><label><input type="checkbox" value="mechas">Mechas</label><label><input type="checkbox" value="luzes">Luzes</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Dia preferido, tamanho do cabelo"><p data-msg aria-live="polite">Oi, M Studio! Vim pelo site e quero marcar um horário.</p><a data-btn data-envia class="btn" href="https://wa.me/5512996185612" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="du"><div class="w"><span class="lab">Dúvidas</span><h2>Antes de chamar</h2>
+<details><summary>Como marco um horário?</summary><p>Pelo WhatsApp (12) 99618-5612. Use o monte o seu horário acima e a mensagem já sai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores dependem do que você quer fazer. Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário de atendimento?</summary><p>De terça a sábado, das 9h às 19h. Domingo e segunda o salão fica fechado.</p></details>
+<details><summary>Onde fica o salão?</summary><p>R. Tupiniquins, 108, no Pedregulho, em Guaratinguetá-SP.</p></details>
+<details><summary>Posso levar uma foto de referência?</summary><p>Pergunte no WhatsApp como funciona.</p></details></div></section>
+<section class="ho dark"><div class="w hg"><div><span class="lab">Horário</span><h2>Quando estamos abertos</h2><table><tr><td>Segunda</td><td>Fechado</td></tr><tr><td>Terça a sábado</td><td>09:00 às 19:00</td></tr><tr class="fe"><td>Domingo</td><td>Fechado</td></tr></table></div>
+<div><span class="lab">Endereço</span><h2>Venha nos visitar</h2><address>R. Tupiniquins, 108<br>Pedregulho, Guaratinguetá-SP<br>CEP 12511-270</address><a data-btn class="btn" href="https://wa.me/5512996185612?text=Oi%2C%20M%20Studio%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Chamar no WhatsApp</a> <a data-btn class="btn alt" href="https://maps.google.com/?cid=16423000872406469693" target="_blank" rel="noopener">Ver no mapa</a></div></div></section>
+<footer><div class="w">M Studio · Salão de beleza · Guaratinguetá-SP · (12) 99618-5612</div></footer>
+<div class="fx" id="fx"><a data-btn class="btn" href="https://wa.me/5512996185612?text=Oi%2C%20M%20Studio%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar no WhatsApp</a></div>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
